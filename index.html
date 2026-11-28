@@ -3979,6 +3979,7 @@ function camLOS(c,hp){try{const L=G.L,onWall=wallish(L,c);if(onWall&&Y(hp)<=Y(c)
 {const _vt2=vendorTalk;vendorTalk=function(m){const r=_vt2.apply(this,arguments);try{const hs=document.querySelectorAll('#modal .mhead h2'),h2=hs[hs.length-1];if(h2&&m&&m.vt&&VENDORS[m.vt])h2.innerHTML=esc(npcName(m)).toUpperCase()+' <small style="opacity:.7;font-size:.7em">· '+esc(VENDORS[m.vt].n).toUpperCase()+'</small>';}catch(e){}return r;};}
 // ---------- CHANGELOG + LEGEND
 const CHANGELOG=[
+ ['v0.42b','FIX: the first-person ⚙ settings button, D-pad and LOOK stick were hidden all the time in v0.42 — they are back (they only hide while a menu window is open).'],
  ['v0.42','NEW WEAPON ART: every gun and melee weapon re-made as a 3D model rendered to pixel art (first person). Guns rest low and to the side, snap to centre when you fire, then ease back. Melee held up from the centre of the fist with a light swing. STEAM: wall vents hiss, flash red, then blast scalding steam across the hall — time your way past; leaky vents and sidewalk grates on the street. Steam is see-through. Window view: the LOOK 360 stick pans it. First-person windows show the real city outside. Thermal Eyes show heat outlines of the actual body (people hot, machines cold blue, allies green) and follow look up/down. Guns reach 2 tiles further. Robots spark and blow apart instead of bleeding. Shop stall dividers no longer show as night sky. Every changelog entry dated. LOG icon is now ✎. The first-person pad hides while a menu is open.'],
  ['v0.41e','LOOK 360 now tilts up and down too. MESSAGE LOG colours: white for everyday lines, yellow for things you do, red for combat and deaths, green for good news. Wall slams are rare now (a bit of spice, not every fight). Security cameras sweep a red beam across the floor in first person too. Backhand Blades show in first person (a blade out of each forearm). Taser Knuckles and fists punch with a short jab and alternate hands (fixes the arm shooting up the screen). New first-person Minigun with a spinning six-barrel cluster. Balconies only on the west and east outer walls.'],
  ['v0.41c','ELEVATORS are back in fixed spots: the way UP is always on the north edge near the middle, the way DOWN on the south edge, flush in the wall. SURGICAL POD in first person is a real capsule: white shell, glass with reflections, pulsing side rims (cyan idle, red while it works), four arms that reach in, you visible inside. Tapping a tile straight ahead walks straight. Cy-Step (was SilentStep Servos): quieter, springier legs, a bit harder to hit. JETT is rider-sized on a rebuilt hover sled; no more jumping, melee swings sometimes whiff on him, guns work. Allies shout when they are close to dying and can bleed after a heavy hit. WALK AWAY achievement only if every deserter you met walked. Balconies have a standing glass rail in first person. Gravity Hammer has a new sledge look.'],
@@ -4079,7 +4080,7 @@ function showLegend(tab){const S=legendData();let cur=tab||0;
       else{(async()=>{try{const dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null;if(!dl){toast('Download not available here — use copy.');return;}await dl.save({filename:'mega-tower-mania-legend.txt',data:txt});}catch(e){toast('Download cancelled or blocked.');}})();}};};
   draw();}
 // title + menu hooks
-{const tl=$('.tlog');if(tl){tl.textContent='v0.42 · LEGEND & CHANGELOG ▸';tl.style.pointerEvents='auto';tl.style.cursor='pointer';tl.onclick=()=>showLegend(0);}}
+{const tl=$('.tlog');if(tl){tl.textContent='v0.42b · LEGEND & CHANGELOG ▸';tl.style.pointerEvents='auto';tl.style.cursor='pointer';tl.onclick=()=>showLegend(0);}}
 
 // ---------- v0.11 boot terminal + techy creator
 function bootSeq(done){const b=$('#boot'),tx=$('#bootTx'),q=$('#bootQ');b.className='';tx.innerHTML='';q.textContent='';
@@ -8679,7 +8680,7 @@ fpOverlay=function(now){const L=G.L,h=G.hero,g=RD.g;if(!L||!FP.on||!FP.z)return;
 for(const k in ITEMS){const d=ITEMS[k];if(d&&d.type==='gun'&&typeof d.rng==='number'&&!d._rng42){d._rng42=1;d.rng=Math.min(11,d.rng+2);}}
 
 // 6) hide the first-person pad / look stick while a menu or the Link Sync is open
-setInterval(()=>{try{const md=document.getElementById('modal'),pda=document.getElementById('pda'),open=(md&&!md.classList.contains('hide'))||(pda&&!pda.classList.contains('hide'));
+setInterval(()=>{try{const md=document.getElementById('modal'),open=!!(md&&!md.classList.contains('hide'));
   for(const id of ['fpPad','fpStick2','fpGear']){const e=document.getElementById(id);if(e)e.style.visibility=open&&!VW.on?'hidden':'';}}catch(e){}},120);
 
 // changelog dates
