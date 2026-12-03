@@ -286,6 +286,14 @@ body:not(.hud-dev) #mini{top:64px!important}
 <style id="iosSA">html.ios-sa,html.ios-sa body{height:100vh!important;min-height:calc(100% + env(safe-area-inset-top))}
 html.ios-sa #app{top:0!important;bottom:auto!important;height:100vh!important;min-height:calc(100% + env(safe-area-inset-top))}</style>
 <script>(function(){try{if(navigator.standalone===true||matchMedia('(display-mode: standalone)').matches)document.documentElement.classList.add('ios-sa');}catch(e){}})();</script>
+<style id="notap42">
+/* v0.42e: no blue tap highlight, focus ring or text-select popups on phones */
+*{-webkit-tap-highlight-color:rgba(0,0,0,0)!important;-webkit-touch-callout:none}
+*:focus,*:focus-visible,*:active{outline:none!important}
+html,body,canvas,button,div,span,img{-webkit-user-select:none;user-select:none}
+input,textarea,[contenteditable="true"]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+</style>
+<script>document.addEventListener('focusin',e=>{const t=e.target;if(t&&t.blur&&!/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)&&!t.isContentEditable)t.blur();},true);</script>
 </head>
 <body>
 <div id="app">
@@ -3979,6 +3987,7 @@ function camLOS(c,hp){try{const L=G.L,onWall=wallish(L,c);if(onWall&&Y(hp)<=Y(c)
 {const _vt2=vendorTalk;vendorTalk=function(m){const r=_vt2.apply(this,arguments);try{const hs=document.querySelectorAll('#modal .mhead h2'),h2=hs[hs.length-1];if(h2&&m&&m.vt&&VENDORS[m.vt])h2.innerHTML=esc(npcName(m)).toUpperCase()+' <small style="opacity:.7;font-size:.7em">· '+esc(VENDORS[m.vt].n).toUpperCase()+'</small>';}catch(e){}return r;};}
 // ---------- CHANGELOG + LEGEND
 const CHANGELOG=[
+ ['v0.42e','No more blue tap highlight, focus ring or text-select popup when you tap around the game on a phone.'],
  ['v0.42d','Sentinel Edge gets the new 3D-rendered art (hook visible). New ⚙ first-person setting WEAPON ART: 3D (default) or Classic (the old arm-style weapons). Gun Hand implant raise shows even with a melee weapon equipped. Steam now draws behind your weapon, not over it.'],
  ['v0.42c','First-person hands and sleeves now match your character: skin tone from the creator, sleeves from your armour or outfit (bare arms with no armour).'],
  ['v0.42b','FIX: the first-person ⚙ settings button, D-pad and LOOK stick were hidden all the time in v0.42 — they are back (they only hide while a menu window is open).'],
@@ -4082,7 +4091,7 @@ function showLegend(tab){const S=legendData();let cur=tab||0;
       else{(async()=>{try{const dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null;if(!dl){toast('Download not available here — use copy.');return;}await dl.save({filename:'mega-tower-mania-legend.txt',data:txt});}catch(e){toast('Download cancelled or blocked.');}})();}};};
   draw();}
 // title + menu hooks
-{const tl=$('.tlog');if(tl){tl.textContent='v0.42d · LEGEND & CHANGELOG ▸';tl.style.pointerEvents='auto';tl.style.cursor='pointer';tl.onclick=()=>showLegend(0);}}
+{const tl=$('.tlog');if(tl){tl.textContent='v0.42e · LEGEND & CHANGELOG ▸';tl.style.pointerEvents='auto';tl.style.cursor='pointer';tl.onclick=()=>showLegend(0);}}
 
 // ---------- v0.11 boot terminal + techy creator
 function bootSeq(done){const b=$('#boot'),tx=$('#bootTx'),q=$('#bootQ');b.className='';tx.innerHTML='';q.textContent='';
