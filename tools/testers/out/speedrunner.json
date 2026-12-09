@@ -1,0 +1,120 @@
+{
+ "floors": [
+  {
+   "from": 0,
+   "to": 1,
+   "turns": 29,
+   "acts": {
+    "move": 26,
+    "blocked": 2,
+    "ascend": 1
+   },
+   "sec": 8.5
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "turns": 52,
+   "acts": {
+    "move": 46,
+    "hit keyholder": 5,
+    "ascend": 1
+   },
+   "sec": 12.7
+  },
+  {
+   "from": 2,
+   "to": 3,
+   "turns": 7,
+   "acts": {
+    "clip": 2,
+    "hit keyholder": 2,
+    "move": 2,
+    "ascend": 1
+   },
+   "sec": 2.1
+  },
+  {
+   "from": 3,
+   "to": 4,
+   "turns": 88,
+   "acts": {
+    "move": 84,
+    "hit keyholder": 3,
+    "ascend": 1
+   },
+   "sec": 13.0
+  },
+  {
+   "from": 4,
+   "to": 5,
+   "turns": 37,
+   "acts": {
+    "move": 34,
+    "hit keyholder": 2,
+    "ascend": 1
+   },
+   "sec": 4.7
+  },
+  {
+   "from": 5,
+   "to": 6,
+   "turns": 51,
+   "acts": {
+    "move": 22,
+    "hit keyholder": 28,
+    "ascend": 1
+   },
+   "sec": 5.8
+  },
+  {
+   "from": 6,
+   "to": 7,
+   "turns": 24,
+   "acts": {
+    "move": 15,
+    "hit keyholder": 8,
+    "ascend": 1
+   },
+   "sec": 0.9
+  },
+  {
+   "from": 7,
+   "to": 8,
+   "turns": 44,
+   "acts": {
+    "move": 29,
+    "hit keyholder": 14,
+    "ascend": 1
+   },
+   "sec": 2.0
+  },
+  {
+   "from": 8,
+   "to": 9,
+   "turns": 50,
+   "acts": {
+    "move": 35,
+    "hit keyholder": 13,
+    "clip": 1,
+    "ascend": 1
+   },
+   "sec": 2.3
+  },
+  {
+   "from": 9,
+   "to": 10,
+   "turns": 61,
+   "acts": {
+    "move": 47,
+    "hit keyholder": 10,
+    "hit-in-way": 3,
+    "ascend": 1
+   },
+   "sec": 2.4
+  }
+ ],
+ "exploits": [],
+ "stuck": [],
+ "errors": []
+}

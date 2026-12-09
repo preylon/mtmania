@@ -1,0 +1,13 @@
+/home/claude/mtmania/tools/testers/out/balance.json
+WEAPONS NO CHANGE: []
+IMPLANTS NO CHANGE: []
+CLASS {'cls': 'enforcer', 'name': 'ENFORCER', 'hp': 26, 'str': 11, 'creds': 300, 'melee': 'wrench', 'gun': None, 'armor': 'hoodie', 'inv': ['heal', 'noodle']}
+CLASS {'cls': 'netrunner', 'name': 'NETRUNNER', 'hp': 18, 'str': 9, 'creds': 300, 'melee': 'switchblade', 'gun': 'shockpistol', 'armor': 'hoodie', 'inv': ['heal', 'noodle']}
+CLASS {'cls': 'ghost', 'name': 'GHOST', 'hp': 20, 'str': 10, 'creds': 300, 'melee': 'switchblade', 'gun': 'knife', 'armor': 'hoodie', 'inv': ['heal', 'noodle']}
+CLASS {'cls': 'gunner', 'name': 'GUNNER', 'hp': 20, 'str': 10, 'creds': 300, 'melee': 'knuckles', 'gun': 'needler', 'armor': 'hoodie', 'inv': ['cell', 'heal', 'noodle', 'ammo']}
+CLASS {'cls': 'tinker', 'name': 'TINKER', 'hp': 20, 'str': 10, 'creds': 300, 'melee': 'wrench', 'gun': None, 'armor': 'hoodie', 'inv': ['kit', 'heal', 'noodle']}
+RUN enforcer 3 2 340 dead []
+RUN netrunner 2 1 340 dead []
+RUN ghost 5 2 406 dead []
+RUN gunner 4 2 409 dead []
+RUN tinker 2 1 352 dead []

@@ -1,0 +1,1377 @@
+{
+ "upgrade_audit": {
+  "weapons_no_change": [],
+  "implants_no_change": [],
+  "detail": {
+   "weapons": [
+    {
+     "k": "knuckles",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 1,
+      "dmgMax": 6
+     },
+     "lvl3": {
+      "dmgMin": 3,
+      "dmgMax": 10
+     },
+     "changes": true
+    },
+    {
+     "k": "switchblade",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 1,
+      "dmgMax": 9
+     },
+     "lvl3": {
+      "dmgMin": 4,
+      "dmgMax": 14
+     },
+     "changes": true
+    },
+    {
+     "k": "wrench",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 1,
+      "dmgMax": 10
+     },
+     "lvl3": {
+      "dmgMin": 4,
+      "dmgMax": 16
+     },
+     "changes": true
+    },
+    {
+     "k": "machete",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 2,
+      "dmgMax": 15
+     },
+     "lvl3": {
+      "dmgMin": 5,
+      "dmgMax": 24
+     },
+     "changes": true
+    },
+    {
+     "k": "baton",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 2,
+      "dmgMax": 12
+     },
+     "lvl3": {
+      "dmgMin": 5,
+      "dmgMax": 19
+     },
+     "changes": true
+    },
+    {
+     "k": "crowbar",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 2,
+      "dmgMax": 17
+     },
+     "lvl3": {
+      "dmgMin": 5,
+      "dmgMax": 28
+     },
+     "changes": true
+    },
+    {
+     "k": "chainblade",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 3,
+      "dmgMax": 20
+     },
+     "lvl3": {
+      "dmgMin": 6,
+      "dmgMax": 32
+     },
+     "changes": true
+    },
+    {
+     "k": "gauntlets",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 2,
+      "dmgMax": 12
+     },
+     "lvl3": {
+      "dmgMin": 5,
+      "dmgMax": 19
+     },
+     "changes": true
+    },
+    {
+     "k": "katana",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 4,
+      "dmgMax": 25
+     },
+     "lvl3": {
+      "dmgMin": 7,
+      "dmgMax": 40
+     },
+     "changes": true
+    },
+    {
+     "k": "thermaxe",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 4,
+      "dmgMax": 35
+     },
+     "lvl3": {
+      "dmgMin": 7,
+      "dmgMax": 56
+     },
+     "changes": true
+    },
+    {
+     "k": "plasmablade",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 5,
+      "dmgMax": 30
+     },
+     "lvl3": {
+      "dmgMin": 8,
+      "dmgMax": 48
+     },
+     "changes": true
+    },
+    {
+     "k": "hammer",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 5,
+      "dmgMax": 48
+     },
+     "lvl3": {
+      "dmgMin": 8,
+      "dmgMax": 77
+     },
+     "changes": true
+    },
+    {
+     "k": "techpistol",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 2,
+      "dmgMax": 8,
+      "max": 6
+     },
+     "lvl3": {
+      "dmgMin": 5,
+      "dmgMax": 14,
+      "max": 9
+     },
+     "changes": true
+    },
+    {
+     "k": "shockpistol",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 2,
+      "dmgMax": 9,
+      "max": 5
+     },
+     "lvl3": {
+      "dmgMin": 5,
+      "dmgMax": 18,
+      "max": 8
+     },
+     "changes": true
+    },
+    {
+     "k": "needler",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 4,
+      "dmgMax": 11,
+      "max": 8
+     },
+     "lvl3": {
+      "dmgMin": 7,
+      "dmgMax": 20,
+      "max": 11
+     },
+     "changes": true
+    },
+    {
+     "k": "scatter",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 7,
+      "dmgMax": 20,
+      "max": 4
+     },
+     "lvl3": {
+      "dmgMin": 10,
+      "dmgMax": 32,
+      "max": 7
+     },
+     "changes": true
+    },
+    {
+     "k": "arc",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 5,
+      "dmgMax": 14,
+      "max": 4
+     },
+     "lvl3": {
+      "dmgMin": 8,
+      "dmgMax": 26,
+      "max": 7
+     },
+     "changes": true
+    },
+    {
+     "k": "rail",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 14,
+      "dmgMax": 30,
+      "max": 4
+     },
+     "lvl3": {
+      "dmgMin": 17,
+      "dmgMax": 45,
+      "max": 7
+     },
+     "changes": true
+    },
+    {
+     "k": "flamer",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 6,
+      "dmgMax": 14,
+      "max": 5
+     },
+     "lvl3": {
+      "dmgMin": 9,
+      "dmgMax": 29,
+      "max": 8
+     },
+     "changes": true
+    },
+    {
+     "k": "plasma",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 22,
+      "dmgMax": 46,
+      "max": 3
+     },
+     "lvl3": {
+      "dmgMin": 25,
+      "dmgMax": 64,
+      "max": 6
+     },
+     "changes": true
+    },
+    {
+     "k": "hoodie",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       6
+      ],
+      "eva": 6
+     },
+     "changes": true
+    },
+    {
+     "k": "coat",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       5
+      ],
+      "eva": 3.6
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       11
+      ],
+      "eva": 6
+     },
+     "changes": true
+    },
+    {
+     "k": "duster",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       5
+      ],
+      "eva": 3.6
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       11
+      ],
+      "eva": 6
+     },
+     "changes": true
+    },
+    {
+     "k": "shortbiker",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       5
+      ],
+      "eva": 3.6
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       11
+      ],
+      "eva": 6
+     },
+     "changes": true
+    },
+    {
+     "k": "biker",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       7
+      ],
+      "eva": 1.296
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       16
+      ],
+      "eva": 6
+     },
+     "changes": true
+    },
+    {
+     "k": "longcoat",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       7
+      ],
+      "eva": 1.296
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       16
+      ],
+      "eva": 6
+     },
+     "changes": true
+    },
+    {
+     "k": "riot",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       9
+      ],
+      "eva": 0.467
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       21
+      ],
+      "eva": 2.16
+     },
+     "changes": true
+    },
+    {
+     "k": "warden",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       9
+      ],
+      "eva": 0.467
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       21
+      ],
+      "eva": 2.16
+     },
+     "changes": true
+    },
+    {
+     "k": "exo",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       11
+      ],
+      "eva": 0.168
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       26
+      ],
+      "eva": 0.778
+     },
+     "changes": true
+    },
+    {
+     "k": "s_edge",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 6,
+      "dmgMax": 35
+     },
+     "lvl3": {
+      "dmgMin": 9,
+      "dmgMax": 56
+     },
+     "changes": true
+    },
+    {
+     "k": "s_shell",
+     "type": "armor",
+     "lvl0": {
+      "dr": [
+       0,
+       13
+      ],
+      "eva": 3.6
+     },
+     "lvl3": {
+      "dr": [
+       3,
+       31
+      ],
+      "eva": 3.6
+     },
+     "changes": true
+    },
+    {
+     "k": "s_rifle",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 14,
+      "dmgMax": 30,
+      "max": 4
+     },
+     "lvl3": {
+      "dmgMin": 17,
+      "dmgMax": 51,
+      "max": 7
+     },
+     "changes": true
+    },
+    {
+     "k": "minigun",
+     "type": "gun",
+     "lvl0": {
+      "dmgMin": 3,
+      "dmgMax": 8,
+      "max": 40
+     },
+     "lvl3": {
+      "dmgMin": 6,
+      "dmgMax": 23,
+      "max": 55
+     },
+     "changes": true
+    },
+    {
+     "k": "bat",
+     "type": "melee",
+     "lvl0": {
+      "dmgMin": 1,
+      "dmgMax": 11
+     },
+     "lvl3": {
+      "dmgMin": 4,
+      "dmgMax": 17
+     },
+     "changes": true
+    }
+   ],
+   "implants": [
+    {
+     "k": "reflex",
+     "name": "Reflex Booster",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6.9,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 8.7,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr",
+      "eva"
+     ],
+     "note": ""
+    },
+    {
+     "k": "dermal",
+     "name": "Dermal Plating",
+     "installed": true,
+     "impLevel": [
+      2,
+      4
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       7
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       11
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "pump",
+     "name": "Adrenal Pump",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "capacitor",
+     "name": "Capacitor Coil",
+     "installed": true,
+     "impLevel": [
+      2,
+      4
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "scav",
+     "name": "Scan N' Scav",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "ghoststep",
+     "name": "Cy-Step",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6.66,
+      "stealth": 2,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 7.02,
+      "stealth": 4,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr",
+      "eva",
+      "stealth"
+     ],
+     "note": ""
+    },
+    {
+     "k": "thermal",
+     "name": "Thermal Eyes",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "metab",
+     "name": "Bio-Recycler",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "gunhand",
+     "name": "Gun Hand",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "mantis",
+     "name": "Backhand Blades",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "5-14"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "9-22"
+     },
+     "statsThatMoved": [
+      "dr",
+      "fist"
+     ],
+     "note": ""
+    },
+    {
+     "k": "heart2",
+     "name": "TwinTicker",
+     "installed": true,
+     "impLevel": [
+      2,
+      4
+     ],
+     "before": {
+      "mhp": 12499,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 13699,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "mhp",
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "s_core",
+     "name": "Sentinel Core",
+     "installed": true,
+     "impLevel": [
+      2,
+      4
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "2-6"
+     },
+     "statsThatMoved": [
+      "dr"
+     ],
+     "note": ""
+    },
+    {
+     "k": "breaker",
+     "name": "Breaker Arms",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "3-9"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "5-15"
+     },
+     "statsThatMoved": [
+      "dr",
+      "fist"
+     ],
+     "note": ""
+    },
+    {
+     "k": "gorilla",
+     "name": "IronArms",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "4-11"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "8-21"
+     },
+     "statsThatMoved": [
+      "dr",
+      "fist"
+     ],
+     "note": ""
+    },
+    {
+     "k": "knux",
+     "name": "Shock Knuckles",
+     "installed": true,
+     "impLevel": [
+      1,
+      3
+     ],
+     "before": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "3-7"
+     },
+     "after": {
+      "mhp": 9999,
+      "acc": 11,
+      "dr": [
+       0,
+       3
+      ],
+      "eva": 6,
+      "stealth": 1,
+      "fist": "5-9"
+     },
+     "statsThatMoved": [
+      "dr",
+      "fist"
+     ],
+     "note": ""
+    }
+   ],
+   "dead": [],
+   "base": {
+    "mhp": 9999,
+    "acc": 11,
+    "dr": [
+     0,
+     3
+    ],
+    "eva": 6,
+    "stealth": 1,
+    "fist": "2-6"
+   }
+  }
+ },
+ "classes": [
+  {
+   "cls": "enforcer",
+   "name": "ENFORCER",
+   "hp": 26,
+   "str": 11,
+   "creds": 300,
+   "melee": "wrench",
+   "gun": null,
+   "armor": "hoodie",
+   "inv": [
+    "heal",
+    "noodle"
+   ]
+  },
+  {
+   "cls": "netrunner",
+   "name": "NETRUNNER",
+   "hp": 18,
+   "str": 9,
+   "creds": 300,
+   "melee": "switchblade",
+   "gun": "shockpistol",
+   "armor": "hoodie",
+   "inv": [
+    "heal",
+    "noodle"
+   ]
+  },
+  {
+   "cls": "ghost",
+   "name": "GHOST",
+   "hp": 20,
+   "str": 10,
+   "creds": 300,
+   "melee": "switchblade",
+   "gun": "knife",
+   "armor": "hoodie",
+   "inv": [
+    "heal",
+    "noodle"
+   ]
+  },
+  {
+   "cls": "gunner",
+   "name": "GUNNER",
+   "hp": 20,
+   "str": 10,
+   "creds": 300,
+   "melee": "knuckles",
+   "gun": "needler",
+   "armor": "hoodie",
+   "inv": [
+    "cell",
+    "heal",
+    "noodle",
+    "ammo"
+   ]
+  },
+  {
+   "cls": "tinker",
+   "name": "TINKER",
+   "hp": 20,
+   "str": 10,
+   "creds": 300,
+   "melee": "wrench",
+   "gun": null,
+   "armor": "hoodie",
+   "inv": [
+    "kit",
+    "heal",
+    "noodle"
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 3,
+    "lvl": 2,
+    "creds": 340,
+    "over": true,
+    "log": [
+     "Ezra Marsh comes up from under the bar with a shotgun. \"Not in my house.\"",
+     "\u2605 ACHIEVEMENT \u2014 NOT IN MY HOUSE: Watched a bartender settle it themselves.",
+     "The Rust Dogs Shiv Punk goes down.",
+     "You were killed by a Razorback Unit."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 28,
+     "creds": 340,
+     "hp": "25/26"
+    },
+    {
+     "floor": 2,
+     "turn": 101,
+     "creds": 340,
+     "hp": "10/26"
+    },
+    {
+     "floor": 3,
+     "turn": 187,
+     "creds": 340,
+     "hp": "12/32"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 2,
+    "lvl": 1,
+    "creds": 340,
+    "over": true,
+    "log": [
+     "Picked up Protein Brick.",
+     "Floor 2. You feel open air \u2014 there is a balcony here. Turf: Rust Dogs.",
+     "Someone is screaming \u2014 a civilian is cornered. Drop the attackers before they finish the job.",
+     "You were killed by a Rust Dogs Shiv Punk."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 27,
+     "creds": 340,
+     "hp": "17/18"
+    },
+    {
+     "floor": 2,
+     "turn": 120,
+     "creds": 340,
+     "hp": "8/18"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 406,
+    "over": true,
+    "log": [
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "Ranged slot empty \u2014 out of Throwing Knifes.",
+     "A wall vent hisses and its light flashes red \u2014 steam is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 27,
+     "creds": 340,
+     "hp": "19/20"
+    },
+    {
+     "floor": 2,
+     "turn": 199,
+     "creds": 367,
+     "hp": "17/20"
+    },
+    {
+     "floor": 3,
+     "turn": 232,
+     "creds": 367,
+     "hp": "21/25"
+    },
+    {
+     "floor": 4,
+     "turn": 324,
+     "creds": 392,
+     "hp": "25/25"
+    },
+    {
+     "floor": 5,
+     "turn": 394,
+     "creds": 406,
+     "hp": "21/25"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 4,
+    "lvl": 2,
+    "creds": 409,
+    "over": true,
+    "log": [
+     "FLOOR KEY \u2014 floor 5 is now open in every elevator.",
+     "+18 creds.",
+     "The Scuttle Bot is destroyed.",
+     "You were killed by a Scuttle Bot."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 28,
+     "creds": 340,
+     "hp": "19/20"
+    },
+    {
+     "floor": 2,
+     "turn": 130,
+     "creds": 358,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 196,
+     "creds": 378,
+     "hp": "25/25"
+    },
+    {
+     "floor": 4,
+     "turn": 298,
+     "creds": 391,
+     "hp": "8/25"
+    }
+   ],
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 2,
+    "lvl": 1,
+    "creds": 352,
+    "over": true,
+    "log": [
+     "FLOOR KEY \u2014 floor 3 is now open in every elevator.",
+     "You were too late. The civilian is dead.",
+     "You saw them. You kept walking.",
+     "You were killed by a Sump Kings Shiv Punk."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 28,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 72,
+     "creds": 352,
+     "hp": "20/20"
+    }
+   ],
+   "errors": []
+  }
+ ]
+}

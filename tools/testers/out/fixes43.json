@@ -1,0 +1,13 @@
+{
+ "linksync_minimise": "FAIL menu open after tapping \u2013: true",
+ "fire_cancel": "PASS mode after 1st fire, after 2nd null, shots left 6",
+ "twinticker_upgrade": "FAIL max HP 12499 -> 12499",
+ "upgrade_message": "FAIL no upgrade line",
+ "rook_bench": "FAIL lvl 1 \u00b7 button \"Mono-Katana\u2192 +1 for \u25c8252\" \u00b7 no ROOK line",
+ "pods_only_at_docs": "FAIL 19 pods on 48 floors, 5 without a doc",
+ "mirrors_rare": "FAIL max mirrors on a floor: 15",
+ "pod_kept_clear": "FAIL NPC on pod after a turn: true",
+ "shakedown_runs": "FAIL still on map after robbing: false, moved: false",
+ "no_web_tap": "FAIL touchstart default prevented: false",
+ "errors": []
+}
