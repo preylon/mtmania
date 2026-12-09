@@ -1155,14 +1155,128 @@
   {
    "cls": "enforcer",
    "end": {
-    "floor": 3,
-    "lvl": 2,
-    "creds": 340,
+    "floor": 2,
+    "lvl": 1,
+    "creds": 353,
     "over": true,
     "log": [
-     "Ezra Marsh comes up from under the bar with a shotgun. \"Not in my house.\"",
-     "\u2605 ACHIEVEMENT \u2014 NOT IN MY HOUSE: Watched a bartender settle it themselves.",
-     "The Rust Dogs Shiv Punk goes down.",
+     "Shock plate! Current rips through you.",
+     "You are stunned!",
+     "The Sump Kings Scavenger goes down.",
+     "You were killed by a Junk Drone."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 38,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 2,
+     "turn": 202,
+     "creds": 353,
+     "hp": "20/26"
+    }
+   ],
+   "acts": {
+    "move": 174,
+    "blocked": 2,
+    "to": 34,
+    "ascend": 2,
+    "hit": 16,
+    "heal": 2,
+    "retreat": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 5,
+    "lvl": 3,
+    "creds": 410,
+    "over": true,
+    "log": [
+     "+11 creds.",
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 2,
+     "turn": 162,
+     "creds": 354,
+     "hp": "21/26"
+    },
+    {
+     "floor": 3,
+     "turn": 345,
+     "creds": 369,
+     "hp": "22/32"
+    },
+    {
+     "floor": 4,
+     "turn": 478,
+     "creds": 399,
+     "hp": "36/38"
+    },
+    {
+     "floor": 5,
+     "turn": 642,
+     "creds": 410,
+     "hp": "34/38"
+    }
+   ],
+   "acts": {
+    "move": 393,
+    "blocked": 2,
+    "to": 147,
+    "ascend": 5,
+    "hit": 67,
+    "heal": 4,
+    "rest": 41,
+    "eat": 1,
+    "retreat": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 4,
+    "lvl": 2,
+    "creds": 496,
+    "over": true,
+    "log": [
+     "Picked up Crackjaw Daemon.",
+     "You seat the Crackjaw Daemon in your head jack.",
+     "The Sump Kings Scavenger goes down.",
      "You were killed by a Razorback Unit."
     ]
    },
@@ -1176,37 +1290,348 @@
     },
     {
      "floor": 1,
-     "turn": 28,
+     "turn": 40,
      "creds": 340,
-     "hp": "25/26"
+     "hp": "26/26"
     },
     {
      "floor": 2,
-     "turn": 101,
-     "creds": 340,
-     "hp": "10/26"
+     "turn": 145,
+     "creds": 401,
+     "hp": "26/26"
     },
     {
      "floor": 3,
-     "turn": 187,
-     "creds": 340,
-     "hp": "12/32"
+     "turn": 198,
+     "creds": 401,
+     "hp": "18/26"
+    },
+    {
+     "floor": 4,
+     "turn": 279,
+     "creds": 496,
+     "hp": "22/32"
     }
    ],
+   "acts": {
+    "move": 195,
+    "blocked": 2,
+    "to": 47,
+    "ascend": 4,
+    "hit": 34,
+    "heal": 2,
+    "rest": 9,
+    "retreat": 14,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 466,
+    "over": true,
+    "log": [
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 2,
+     "turn": 75,
+     "creds": 379,
+     "hp": "26/26"
+    },
+    {
+     "floor": 3,
+     "turn": 124,
+     "creds": 408,
+     "hp": "24/26"
+    },
+    {
+     "floor": 4,
+     "turn": 143,
+     "creds": 428,
+     "hp": "27/32"
+    },
+    {
+     "floor": 5,
+     "turn": 248,
+     "creds": 466,
+     "hp": "26/32"
+    }
+   ],
+   "acts": {
+    "move": 182,
+    "blocked": 2,
+    "to": 47,
+    "ascend": 5,
+    "hit": 24,
+    "clip": 3,
+    "rest": 1,
+    "heal": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 2,
+    "lvl": 2,
+    "creds": 388,
+    "over": false,
+    "log": [
+     "Picked up Cryo Foam.",
+     "Picked up Street Hoodie (?).",
+     "You know this kind of kit: Street Hoodie.",
+     "+28 creds."
+    ]
+   },
+   "cause": null,
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 2,
+     "turn": 227,
+     "creds": 360,
+     "hp": "32/32"
+    }
+   ],
+   "acts": {
+    "move": 147,
+    "blocked": 1688,
+    "to": 118,
+    "ascend": 2,
+    "hit": 22,
+    "rest": 22,
+    "heal": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 3,
+    "lvl": 2,
+    "creds": 384,
+    "over": true,
+    "log": [
+     "+1 STAT POINT \u2014 open STATS on your Link Sync to spend it.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 2,
+     "turn": 146,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 3,
+     "turn": 197,
+     "creds": 384,
+     "hp": "26/26"
+    }
+   ],
+   "acts": {
+    "move": 152,
+    "blocked": 2,
+    "to": 60,
+    "ascend": 3,
+    "hit": 30,
+    "heal": 3,
+    "retreat": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 401,
+    "over": true,
+    "log": [
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 2,
+     "turn": 174,
+     "creds": 352,
+     "hp": "16/26"
+    },
+    {
+     "floor": 3,
+     "turn": 214,
+     "creds": 352,
+     "hp": "26/32"
+    },
+    {
+     "floor": 4,
+     "turn": 254,
+     "creds": 370,
+     "hp": "24/32"
+    },
+    {
+     "floor": 5,
+     "turn": 372,
+     "creds": 401,
+     "hp": "18/32"
+    }
+   ],
+   "acts": {
+    "move": 189,
+    "blocked": 2,
+    "to": 63,
+    "ascend": 5,
+    "hit": 33,
+    "heal": 2,
+    "rest": 97,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "enforcer",
+   "end": {
+    "floor": 5,
+    "lvl": 1,
+    "creds": 352,
+    "over": true,
+    "log": [
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "26/26"
+    },
+    {
+     "floor": 2,
+     "turn": 92,
+     "creds": 340,
+     "hp": "20/26"
+    },
+    {
+     "floor": 3,
+     "turn": 153,
+     "creds": 352,
+     "hp": "26/26"
+    },
+    {
+     "floor": 4,
+     "turn": 169,
+     "creds": 352,
+     "hp": "21/26"
+    },
+    {
+     "floor": 5,
+     "turn": 257,
+     "creds": 352,
+     "hp": "24/26"
+    }
+   ],
+   "acts": {
+    "move": 183,
+    "blocked": 2,
+    "to": 65,
+    "ascend": 5,
+    "hit": 20,
+    "heal": 2,
+    "over": 1
+   },
    "errors": []
   },
   {
    "cls": "netrunner",
    "end": {
-    "floor": 2,
-    "lvl": 1,
-    "creds": 340,
+    "floor": 5,
+    "lvl": 3,
+    "creds": 415,
     "over": true,
     "log": [
-     "Picked up Protein Brick.",
-     "Floor 2. You feel open air \u2014 there is a balcony here. Turf: Rust Dogs.",
-     "Someone is screaming \u2014 a civilian is cornered. Drop the attackers before they finish the job.",
-     "You were killed by a Rust Dogs Shiv Punk."
+     "FLOOR KEY \u2014 floor 5 is now open in every elevator.",
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You were killed by THE SCRAP KING."
     ]
    },
    "cause": "dead",
@@ -1219,17 +1644,474 @@
     },
     {
      "floor": 1,
-     "turn": 27,
+     "turn": 41,
      "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 2,
+     "turn": 127,
+     "creds": 394,
      "hp": "17/18"
+    },
+    {
+     "floor": 3,
+     "turn": 247,
+     "creds": 415,
+     "hp": "21/23"
+    },
+    {
+     "floor": 4,
+     "turn": 322,
+     "creds": 415,
+     "hp": "16/23"
+    },
+    {
+     "floor": 5,
+     "turn": 503,
+     "creds": 415,
+     "hp": "14/28"
+    }
+   ],
+   "acts": {
+    "move": 225,
+    "blocked": 2,
+    "to": 76,
+    "ascend": 5,
+    "shoot": 55,
+    "heal": 2,
+    "hit": 20,
+    "rest": 94,
+    "eat": 1,
+    "retreat": 34,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 639,
+    "over": true,
+    "log": [
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 2,
+     "turn": 189,
+     "creds": 507,
+     "hp": "16/23"
+    },
+    {
+     "floor": 3,
+     "turn": 386,
+     "creds": 578,
+     "hp": "23/23"
+    },
+    {
+     "floor": 4,
+     "turn": 502,
+     "creds": 611,
+     "hp": "18/23"
+    },
+    {
+     "floor": 5,
+     "turn": 532,
+     "creds": 639,
+     "hp": "21/23"
+    }
+   ],
+   "acts": {
+    "move": 324,
+    "blocked": 2,
+    "to": 148,
+    "ascend": 5,
+    "shoot": 44,
+    "hit": 5,
+    "eat": 1,
+    "rest": 21,
+    "heal": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 2,
+    "lvl": 2,
+    "creds": 395,
+    "over": true,
+    "log": [
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "The Wire Rats Zip-Gun Kid goes down.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Wire Rats Zip-Gun Kid."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 2,
+     "turn": 106,
+     "creds": 367,
+     "hp": "21/23"
+    }
+   ],
+   "acts": {
+    "move": 77,
+    "blocked": 2,
+    "to": 33,
+    "ascend": 2,
+    "shoot": 16,
+    "hit": 5,
+    "heal": 2,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 2,
+    "lvl": 2,
+    "creds": 387,
+    "over": true,
+    "log": [
+     "Picked up Repair Kit.",
+     "Picked up Riot Plating (?).",
+     "Your TECH reads the serial: Riot Plating -1.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 38,
+     "creds": 340,
+     "hp": "18/18"
     },
     {
      "floor": 2,
      "turn": 120,
      "creds": 340,
-     "hp": "8/18"
+     "hp": "18/18"
     }
    ],
+   "acts": {
+    "move": 100,
+    "blocked": 2,
+    "to": 84,
+    "ascend": 2,
+    "shoot": 18,
+    "hit": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 4,
+    "lvl": 3,
+    "creds": 480,
+    "over": true,
+    "log": [
+     "+15 creds.",
+     "Picked up Aim Assist.",
+     "You seat the Aim Assist in your head jack.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 38,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 2,
+     "turn": 165,
+     "creds": 437,
+     "hp": "23/23"
+    },
+    {
+     "floor": 3,
+     "turn": 341,
+     "creds": 465,
+     "hp": "25/28"
+    },
+    {
+     "floor": 4,
+     "turn": 352,
+     "creds": 465,
+     "hp": "23/28"
+    }
+   ],
+   "acts": {
+    "move": 215,
+    "blocked": 2,
+    "to": 139,
+    "ascend": 4,
+    "shoot": 45,
+    "heal": 3,
+    "hit": 13,
+    "clip": 2,
+    "eat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 2,
+    "lvl": 1,
+    "creds": 340,
+    "over": true,
+    "log": [
+     "Floor 2. You feel open air \u2014 there is a balcony here. Turf: Sump Kings.",
+     "The Junk Drone is destroyed.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 38,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 2,
+     "turn": 84,
+     "creds": 340,
+     "hp": "18/18"
+    }
+   ],
+   "acts": {
+    "move": 96,
+    "blocked": 2,
+    "to": 8,
+    "ascend": 2,
+    "shoot": 9,
+    "heal": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 1,
+    "lvl": 1,
+    "creds": 355,
+    "over": true,
+    "log": [
+     "FLOOR KEY \u2014 floor 2 is now open in every elevator.",
+     "You spot a trap: Shock plate.",
+     "The Redline wears off. Your hands shake.",
+     "You were killed by a Junk Drone."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "18/18"
+    }
+   ],
+   "acts": {
+    "move": 57,
+    "blocked": 2,
+    "to": 24,
+    "ascend": 1,
+    "shoot": 8,
+    "heal": 2,
+    "rest": 3,
+    "retreat": 3,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "netrunner",
+   "end": {
+    "floor": 5,
+    "lvl": 3,
+    "creds": 454,
+    "over": true,
+    "log": [
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "18/18"
+    },
+    {
+     "floor": 2,
+     "turn": 163,
+     "creds": 359,
+     "hp": "18/18"
+    },
+    {
+     "floor": 3,
+     "turn": 232,
+     "creds": 392,
+     "hp": "21/23"
+    },
+    {
+     "floor": 4,
+     "turn": 311,
+     "creds": 419,
+     "hp": "22/23"
+    },
+    {
+     "floor": 5,
+     "turn": 387,
+     "creds": 454,
+     "hp": "28/28"
+    }
+   ],
+   "acts": {
+    "move": 266,
+    "blocked": 2,
+    "to": 85,
+    "ascend": 5,
+    "shoot": 39,
+    "heal": 4,
+    "hit": 10,
+    "eat": 1,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 2,
+    "lvl": 2,
+    "creds": 412,
+    "over": true,
+    "log": [
+     "You can't use that directly.",
+     "You can't use that directly.",
+     "You can't use that directly.",
+     "You were killed by a Razorback Unit."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 221,
+     "creds": 366,
+     "hp": "12/25"
+    }
+   ],
+   "acts": {
+    "move": 111,
+    "blocked": 2,
+    "to": 73,
+    "ascend": 2,
+    "shoot": 21,
+    "heal": 2,
+    "hit": 3,
+    "retreat": 8,
+    "rest": 30,
+    "over": 1
+   },
    "errors": []
   },
   {
@@ -1237,11 +2119,1215 @@
    "end": {
     "floor": 5,
     "lvl": 2,
+    "creds": 459,
+    "over": true,
+    "log": [
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "Ranged slot empty \u2014 out of Throwing Knifes.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 178,
+     "creds": 366,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 251,
+     "creds": 408,
+     "hp": "12/20"
+    },
+    {
+     "floor": 4,
+     "turn": 376,
+     "creds": 420,
+     "hp": "20/25"
+    },
+    {
+     "floor": 5,
+     "turn": 445,
+     "creds": 459,
+     "hp": "23/25"
+    }
+   ],
+   "acts": {
+    "move": 263,
+    "blocked": 2,
+    "to": 93,
+    "ascend": 5,
+    "shoot": 43,
+    "rest": 47,
+    "heal": 2,
+    "hit": 4,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 3,
+    "lvl": 2,
     "creds": 406,
     "over": true,
     "log": [
-     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "Picked up Smokes.",
+     "Picked up Throwing Knife.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 180,
+     "creds": 392,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 333,
+     "creds": 406,
+     "hp": "25/25"
+    }
+   ],
+   "acts": {
+    "move": 286,
+    "blocked": 2,
+    "to": 148,
+    "ascend": 3,
+    "shoot": 29,
+    "heal": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 460,
+    "over": true,
+    "log": [
      "Ranged slot empty \u2014 out of Throwing Knifes.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 79,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 139,
+     "creds": 384,
+     "hp": "21/25"
+    },
+    {
+     "floor": 4,
+     "turn": 185,
+     "creds": 399,
+     "hp": "25/25"
+    },
+    {
+     "floor": 5,
+     "turn": 263,
+     "creds": 460,
+     "hp": "25/25"
+    }
+   ],
+   "acts": {
+    "move": 163,
+    "blocked": 3,
+    "to": 73,
+    "ascend": 5,
+    "shoot": 31,
+    "heal": 4,
+    "hit": 8,
+    "retreat": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 2,
+    "lvl": 1,
+    "creds": 381,
+    "over": true,
+    "log": [
+     "Picked up Throwing Knife.",
+     "The Rust Dogs Scavenger goes down.",
+     "Picked up Throwing Knife.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 96,
+     "creds": 381,
+     "hp": "17/20"
+    }
+   ],
+   "acts": {
+    "move": 82,
+    "blocked": 2,
+    "to": 31,
+    "ascend": 2,
+    "shoot": 13,
+    "heal": 2,
+    "pickup": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 3,
+    "lvl": 2,
+    "creds": 430,
+    "over": true,
+    "log": [
+     "Ranged slot empty \u2014 out of Throwing Knifes.",
+     "Floor 3. You feel open air \u2014 there is a balcony here. Turf: Wire Rats.",
+     "+29 creds.",
+     "You were killed by a Razorback Unit."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 142,
+     "creds": 379,
+     "hp": "19/25"
+    },
+    {
+     "floor": 3,
+     "turn": 163,
+     "creds": 401,
+     "hp": "19/25"
+    }
+   ],
+   "acts": {
+    "move": 113,
+    "blocked": 2,
+    "to": 48,
+    "ascend": 3,
+    "shoot": 25,
+    "heal": 1,
+    "rest": 4,
+    "hit": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 4,
+    "lvl": 2,
+    "creds": 506,
+    "over": true,
+    "log": [
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "Ranged slot empty \u2014 out of Throwing Knifes.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Razorback Unit."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 115,
+     "creds": 356,
+     "hp": "15/20"
+    },
+    {
+     "floor": 3,
+     "turn": 194,
+     "creds": 437,
+     "hp": "17/25"
+    },
+    {
+     "floor": 4,
+     "turn": 296,
+     "creds": 506,
+     "hp": "21/25"
+    }
+   ],
+   "acts": {
+    "move": 215,
+    "blocked": 3,
+    "to": 111,
+    "ascend": 4,
+    "shoot": 28,
+    "rest": 11,
+    "hit": 3,
+    "heal": 2,
+    "retreat": 4
+   },
+   "errors": []
+  },
+  {
+   "cls": "ghost",
+   "end": {
+    "floor": 3,
+    "lvl": 2,
+    "creds": 359,
+    "over": true,
+    "log": [
+     "KILL STREAK \u2014 BRUTAL FINISHER.",
+     "Throwing Knifes back in your ranged slot.",
+     "Picked up Throwing Knife.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 38,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 105,
+     "creds": 340,
+     "hp": "16/20"
+    },
+    {
+     "floor": 3,
+     "turn": 172,
+     "creds": 359,
+     "hp": "20/25"
+    }
+   ],
+   "acts": {
+    "move": 125,
+    "blocked": 2,
+    "to": 31,
+    "ascend": 3,
+    "shoot": 28,
+    "hit": 4,
+    "rest": 10,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 1,
+    "lvl": 1,
+    "creds": 434,
+    "over": true,
+    "log": [
+     "Picked up Myo-Graft.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Razorback Unit."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    }
+   ],
+   "acts": {
+    "move": 112,
+    "blocked": 2,
+    "to": 62,
+    "ascend": 1,
+    "shoot": 9,
+    "rest": 24,
+    "hit": 6,
+    "heal": 2,
+    "retreat": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 5,
+    "lvl": 3,
+    "creds": 497,
+    "over": true,
+    "log": [
+     "The Redline wears off. Your hands shake.",
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 127,
+     "creds": 409,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 140,
+     "creds": 409,
+     "hp": "20/20"
+    },
+    {
+     "floor": 4,
+     "turn": 261,
+     "creds": 448,
+     "hp": "23/25"
+    },
+    {
+     "floor": 5,
+     "turn": 336,
+     "creds": 497,
+     "hp": "28/30"
+    }
+   ],
+   "acts": {
+    "move": 226,
+    "blocked": 2,
+    "to": 61,
+    "ascend": 5,
+    "shoot": 9,
+    "hit": 44,
+    "rest": 3,
+    "heal": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 432,
+    "over": true,
+    "log": [
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 145,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 162,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 4,
+     "turn": 271,
+     "creds": 385,
+     "hp": "25/25"
+    },
+    {
+     "floor": 5,
+     "turn": 404,
+     "creds": 432,
+     "hp": "15/25"
+    }
+   ],
+   "acts": {
+    "move": 279,
+    "blocked": 2,
+    "to": 71,
+    "ascend": 5,
+    "shoot": 9,
+    "hit": 32,
+    "heal": 2,
+    "rest": 23,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 3,
+    "lvl": 1,
+    "creds": 364,
+    "over": true,
+    "log": [
+     "Scalding steam! -3 HP.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Razorback Unit."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 90,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 144,
+     "creds": 340,
+     "hp": "14/20"
+    }
+   ],
+   "acts": {
+    "move": 163,
+    "blocked": 2,
+    "to": 41,
+    "ascend": 3,
+    "shoot": 9,
+    "hit": 12,
+    "rest": 1,
+    "heal": 2,
+    "retreat": 3,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 2,
+    "lvl": 2,
+    "creds": 434,
+    "over": true,
+    "log": [
+     "Picked up Box of Rounds \u00d72.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 129,
+     "creds": 402,
+     "hp": "20/20"
+    }
+   ],
+   "acts": {
+    "move": 127,
+    "blocked": 2,
+    "to": 46,
+    "ascend": 2,
+    "shoot": 9,
+    "hit": 11,
+    "heal": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 426,
+    "over": true,
+    "log": [
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "Picked up Box of Rounds \u00d72.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 162,
+     "creds": 349,
+     "hp": "17/20"
+    },
+    {
+     "floor": 3,
+     "turn": 201,
+     "creds": 397,
+     "hp": "20/20"
+    },
+    {
+     "floor": 4,
+     "turn": 213,
+     "creds": 397,
+     "hp": "25/25"
+    },
+    {
+     "floor": 5,
+     "turn": 333,
+     "creds": 426,
+     "hp": "19/25"
+    }
+   ],
+   "acts": {
+    "move": 221,
+    "blocked": 2,
+    "to": 83,
+    "ascend": 5,
+    "shoot": 9,
+    "clip": 2,
+    "hit": 23,
+    "heal": 2,
+    "rest": 7,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 516,
+    "over": true,
+    "log": [
+     "Picked up Box of Rounds.",
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 157,
+     "creds": 450,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 246,
+     "creds": 486,
+     "hp": "22/25"
+    },
+    {
+     "floor": 4,
+     "turn": 261,
+     "creds": 486,
+     "hp": "18/25"
+    },
+    {
+     "floor": 5,
+     "turn": 396,
+     "creds": 516,
+     "hp": "19/25"
+    }
+   ],
+   "acts": {
+    "move": 236,
+    "blocked": 2,
+    "to": 115,
+    "ascend": 5,
+    "shoot": 9,
+    "hit": 39,
+    "heal": 2,
+    "clip": 2,
+    "rest": 2,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "gunner",
+   "end": {
+    "floor": 4,
+    "lvl": 3,
+    "creds": 464,
+    "over": true,
+    "log": [
+     "Picked up Switchblade (?).",
+     "Picked up Box of Rounds.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 48,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 261,
+     "creds": 449,
+     "hp": "20/25"
+    },
+    {
+     "floor": 4,
+     "turn": 362,
+     "creds": 449,
+     "hp": "23/25"
+    }
+   ],
+   "acts": {
+    "move": 278,
+    "blocked": 2,
+    "to": 100,
+    "ascend": 4,
+    "shoot": 9,
+    "heal": 3,
+    "hit": 58,
+    "rest": 51,
+    "retreat": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 5,
+    "lvl": 3,
+    "creds": 433,
+    "over": true,
+    "log": [
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "The Scrap King ROARS and tears off its plating. It is faster now.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 129,
+     "creds": 387,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 254,
+     "creds": 404,
+     "hp": "17/25"
+    },
+    {
+     "floor": 4,
+     "turn": 330,
+     "creds": 433,
+     "hp": "19/25"
+    },
+    {
+     "floor": 5,
+     "turn": 418,
+     "creds": 433,
+     "hp": "25/30"
+    }
+   ],
+   "acts": {
+    "move": 239,
+    "blocked": 2,
+    "to": 140,
+    "ascend": 5,
+    "hit": 18,
+    "clip": 2,
+    "rest": 29,
+    "heal": 2,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 7,
+    "lvl": 4,
+    "creds": 602,
+    "over": true,
+    "log": [
+     "Scout Drone: \"!! DAMAGE !!\"",
+     "Your Scout Drone is destroyed.",
+     "You are bleeding.",
+     "You were killed by a Jade Lotus Knife Dancer."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 40,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 123,
+     "creds": 383,
+     "hp": "14/20"
+    },
+    {
+     "floor": 3,
+     "turn": 188,
+     "creds": 436,
+     "hp": "18/25"
+    },
+    {
+     "floor": 4,
+     "turn": 218,
+     "creds": 494,
+     "hp": "25/25"
+    },
+    {
+     "floor": 5,
+     "turn": 253,
+     "creds": 501,
+     "hp": "30/30"
+    },
+    {
+     "floor": 6,
+     "turn": 313,
+     "creds": 577,
+     "hp": "22/35"
+    },
+    {
+     "floor": 7,
+     "turn": 415,
+     "creds": 602,
+     "hp": "23/35"
+    }
+   ],
+   "acts": {
+    "move": 262,
+    "blocked": 2,
+    "to": 97,
+    "ascend": 7,
+    "hit": 36,
+    "rest": 41,
+    "heal": 2,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 5,
+    "lvl": 3,
+    "creds": 470,
+    "over": true,
+    "log": [
+     "The Sump Kings Scavenger goes down.",
+     "Floor 5. The air hums. Something big is waiting.",
+     "LOCKDOWN. Floor 6 needs this floor's key \u2014 the Keyholder (the boss) has it.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 38,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 193,
+     "creds": 429,
+     "hp": "25/25"
+    },
+    {
+     "floor": 3,
+     "turn": 278,
+     "creds": 449,
+     "hp": "25/25"
+    },
+    {
+     "floor": 4,
+     "turn": 321,
+     "creds": 462,
+     "hp": "25/25"
+    },
+    {
+     "floor": 5,
+     "turn": 384,
+     "creds": 470,
+     "hp": "28/30"
+    }
+   ],
+   "acts": {
+    "move": 261,
+    "blocked": 2,
+    "to": 72,
+    "ascend": 5,
+    "hit": 14,
+    "rest": 30,
+    "heal": 2,
+    "shoot": 16,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 5,
+    "lvl": 2,
+    "creds": 473,
+    "over": true,
+    "log": [
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "The Scrap King ROARS and tears off its plating. It is faster now.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by THE SCRAP KING."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 38,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 115,
+     "creds": 380,
+     "hp": "20/20"
+    },
+    {
+     "floor": 3,
+     "turn": 200,
+     "creds": 419,
+     "hp": "13/20"
+    },
+    {
+     "floor": 4,
+     "turn": 264,
+     "creds": 451,
+     "hp": "20/20"
+    },
+    {
+     "floor": 5,
+     "turn": 448,
+     "creds": 473,
+     "hp": "17/25"
+    }
+   ],
+   "acts": {
+    "move": 236,
+    "blocked": 2,
+    "to": 85,
+    "ascend": 5,
+    "hit": 23,
+    "heal": 3,
+    "rest": 120,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 3,
+    "lvl": 2,
+    "creds": 497,
+    "over": true,
+    "log": [
+     "A wall vent hisses and its light flashes red \u2014 steam is coming.",
+     "Scalding steam! -4 HP.",
+     "You were killed by scalding steam.",
+     "Scalding steam! -4 HP."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 144,
+     "creds": 363,
+     "hp": "14/20"
+    },
+    {
+     "floor": 3,
+     "turn": 263,
+     "creds": 458,
+     "hp": "18/25"
+    }
+   ],
+   "acts": {
+    "move": 192,
+    "blocked": 3,
+    "to": 105,
+    "ascend": 3,
+    "hit": 9,
+    "heal": 1,
+    "rest": 83,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 5,
+    "lvl": 3,
+    "creds": 493,
+    "over": true,
+    "log": [
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "The Scrap King ROARS and tears off its plating. It is faster now.",
      "A wall vent hisses and its light flashes red \u2014 steam is coming.",
      "You were killed by THE SCRAP KING."
     ]
@@ -1256,98 +3342,61 @@
     },
     {
      "floor": 1,
-     "turn": 27,
+     "turn": 38,
      "creds": 340,
-     "hp": "19/20"
+     "hp": "20/20"
     },
     {
      "floor": 2,
-     "turn": 199,
-     "creds": 367,
-     "hp": "17/20"
+     "turn": 154,
+     "creds": 351,
+     "hp": "17/25"
     },
     {
      "floor": 3,
-     "turn": 232,
-     "creds": 367,
-     "hp": "21/25"
+     "turn": 172,
+     "creds": 371,
+     "hp": "17/25"
     },
     {
      "floor": 4,
-     "turn": 324,
-     "creds": 392,
-     "hp": "25/25"
+     "turn": 215,
+     "creds": 429,
+     "hp": "17/25"
     },
     {
      "floor": 5,
-     "turn": 394,
-     "creds": 406,
-     "hp": "21/25"
+     "turn": 334,
+     "creds": 493,
+     "hp": "30/30"
     }
    ],
-   "errors": []
-  },
-  {
-   "cls": "gunner",
-   "end": {
-    "floor": 4,
-    "lvl": 2,
-    "creds": 409,
-    "over": true,
-    "log": [
-     "FLOOR KEY \u2014 floor 5 is now open in every elevator.",
-     "+18 creds.",
-     "The Scuttle Bot is destroyed.",
-     "You were killed by a Scuttle Bot."
-    ]
+   "acts": {
+    "move": 190,
+    "blocked": 2,
+    "to": 61,
+    "ascend": 5,
+    "hit": 18,
+    "rest": 65,
+    "heal": 2,
+    "shoot": 14,
+    "retreat": 1,
+    "over": 1
    },
-   "cause": "dead",
-   "floors": [
-    {
-     "floor": 0,
-     "turn": 0,
-     "creds": 340,
-     "hp": "20/20"
-    },
-    {
-     "floor": 1,
-     "turn": 28,
-     "creds": 340,
-     "hp": "19/20"
-    },
-    {
-     "floor": 2,
-     "turn": 130,
-     "creds": 358,
-     "hp": "20/20"
-    },
-    {
-     "floor": 3,
-     "turn": 196,
-     "creds": 378,
-     "hp": "25/25"
-    },
-    {
-     "floor": 4,
-     "turn": 298,
-     "creds": 391,
-     "hp": "8/25"
-    }
-   ],
    "errors": []
   },
   {
    "cls": "tinker",
    "end": {
-    "floor": 2,
-    "lvl": 1,
-    "creds": 352,
+    "floor": 4,
+    "lvl": 3,
+    "creds": 421,
     "over": true,
     "log": [
-     "FLOOR KEY \u2014 floor 3 is now open in every elevator.",
-     "You were too late. The civilian is dead.",
-     "You saw them. You kept walking.",
-     "You were killed by a Sump Kings Shiv Punk."
+     "The Rust Dogs Zip-Gun Kid goes down.",
+     "Picked up Flashbang.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Clinic Warden."
     ]
    },
    "cause": "dead",
@@ -1360,18 +3409,250 @@
     },
     {
      "floor": 1,
-     "turn": 28,
+     "turn": 40,
      "creds": 340,
      "hp": "20/20"
     },
     {
      "floor": 2,
-     "turn": 72,
-     "creds": 352,
-     "hp": "20/20"
+     "turn": 140,
+     "creds": 406,
+     "hp": "16/25"
+    },
+    {
+     "floor": 3,
+     "turn": 170,
+     "creds": 421,
+     "hp": "17/25"
+    },
+    {
+     "floor": 4,
+     "turn": 200,
+     "creds": 421,
+     "hp": "15/25"
     }
    ],
+   "acts": {
+    "move": 149,
+    "blocked": 2,
+    "to": 54,
+    "ascend": 4,
+    "hit": 13,
+    "heal": 2,
+    "rest": 22,
+    "retreat": 1,
+    "over": 1
+   },
+   "errors": []
+  },
+  {
+   "cls": "tinker",
+   "end": {
+    "floor": 3,
+    "lvl": 1,
+    "creds": 403,
+    "over": true,
+    "log": [
+     "Picked up Switchblade (?).",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You hit the Redline. Heart slams, wounds close. The crash is coming.",
+     "You were killed by a Clinic Warden."
+    ]
+   },
+   "cause": "dead",
+   "floors": [
+    {
+     "floor": 0,
+     "turn": 0,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 1,
+     "turn": 41,
+     "creds": 340,
+     "hp": "20/20"
+    },
+    {
+     "floor": 2,
+     "turn": 84,
+     "creds": 356,
+     "hp": "13/20"
+    },
+    {
+     "floor": 3,
+     "turn": 163,
+     "creds": 403,
+     "hp": "16/20"
+    }
+   ],
+   "acts": {
+    "move": 135,
+    "blocked": 2,
+    "to": 36,
+    "ascend": 3,
+    "hit": 10,
+    "rest": 20,
+    "heal": 2,
+    "over": 1
+   },
    "errors": []
   }
- ]
+ ],
+ "summary": {
+  "enforcer": {
+   "runs": 8,
+   "floors": [
+    2,
+    5,
+    4,
+    5,
+    2,
+    3,
+    5,
+    5
+   ],
+   "killers": {
+    "a Junk Drone": 1,
+    "THE SCRAP KING": 4,
+    "a Razorback Unit": 1,
+    "alive": 1,
+    "a Clinic Warden": 1
+   },
+   "creds": [
+    353,
+    410,
+    496,
+    466,
+    388,
+    384,
+    401,
+    352
+   ],
+   "avg_floor": 3.9,
+   "best": 5
+  },
+  "netrunner": {
+   "runs": 8,
+   "floors": [
+    5,
+    5,
+    2,
+    2,
+    4,
+    2,
+    1,
+    5
+   ],
+   "killers": {
+    "THE SCRAP KING": 3,
+    "a Wire Rats Zip-Gun Kid": 1,
+    "a Clinic Warden": 3,
+    "a Junk Drone": 1
+   },
+   "creds": [
+    415,
+    639,
+    395,
+    387,
+    480,
+    340,
+    355,
+    454
+   ],
+   "avg_floor": 3.2,
+   "best": 5
+  },
+  "ghost": {
+   "runs": 8,
+   "floors": [
+    2,
+    5,
+    3,
+    5,
+    2,
+    3,
+    4,
+    3
+   ],
+   "killers": {
+    "a Razorback Unit": 3,
+    "THE SCRAP KING": 2,
+    "a Clinic Warden": 3
+   },
+   "creds": [
+    412,
+    459,
+    406,
+    460,
+    381,
+    430,
+    506,
+    359
+   ],
+   "avg_floor": 3.4,
+   "best": 5
+  },
+  "gunner": {
+   "runs": 8,
+   "floors": [
+    1,
+    5,
+    5,
+    3,
+    2,
+    5,
+    5,
+    4
+   ],
+   "killers": {
+    "a Razorback Unit": 2,
+    "THE SCRAP KING": 4,
+    "a Clinic Warden": 2
+   },
+   "creds": [
+    434,
+    497,
+    432,
+    364,
+    434,
+    426,
+    516,
+    464
+   ],
+   "avg_floor": 3.8,
+   "best": 5
+  },
+  "tinker": {
+   "runs": 8,
+   "floors": [
+    5,
+    7,
+    5,
+    5,
+    3,
+    5,
+    4,
+    3
+   ],
+   "killers": {
+    "THE SCRAP KING": 4,
+    "a Jade Lotus Knife Dancer": 1,
+    "Scalding steam! -4 HP": 1,
+    "a Clinic Warden": 2
+   },
+   "creds": [
+    433,
+    602,
+    470,
+    473,
+    497,
+    493,
+    421,
+    403
+   ],
+   "avg_floor": 4.6,
+   "best": 7
+  }
+ }
 }

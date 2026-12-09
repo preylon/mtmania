@@ -27,20 +27,23 @@ AUDIT_JS=r"""()=>{const h=G.hero,out={weapons:[],implants:[],dead:[]};
  h.eq.imp=saveImp;h.mhp=saveMhp;h.hp=h.mhp;out.base=base;return out;}"""
 CLASS_JS=r"""()=>Object.entries(CLASSES).map(([k,c])=>{newGame({name:'B',cls:k,diff:UI.cr.diff,look:Object.assign({},UI.cr.look)});const h=G.hero;
   return {cls:k,name:c.n||c.name||k,hp:h.mhp,str:h.str,creds:h.creds,melee:h.eq.melee&&h.eq.melee.k,gun:h.eq.gun&&h.eq.gun.k,armor:h.eq.armor&&h.eq.armor.k,inv:h.inv.map(i=>i.k)};})"""
+BRAIN=os.environ.get('BOT','smart')
 async def run_class(p,cls,turns=1500):
     b,pg=await launch(p);await new_game(pg,cls=cls)
     await pg.add_script_tag(path=os.path.join(os.path.dirname(__file__),'bot.js'))
+    await pg.add_script_tag(path=os.path.join(os.path.dirname(__file__),'bot2.js'))
     await pg.evaluate("()=>{actAcceptJob()}")
-    per=[];last=-1;cause=None
+    per=[];last=-1;cause=None;acts={}
     for t in range(turns):
-        a=await pg.evaluate("()=>BOT.turn('fight')")
+        a=await pg.evaluate("()=>BOT2.turn()") if BRAIN=='smart' else await pg.evaluate("()=>BOT.turn('fight')")
+        kk=str(a).split(' ')[0];acts[kk]=acts.get(kk,0)+1
         st=await pg.evaluate("()=>[G.depth,G.hero.creds,G.hero.hp,G.hero.mhp,G.over?(G.cause||G.deathCause||'dead'):null]") if t%10==0 or a in('ascend','over') else None
         if st:
             if st[0]!=last:per.append({'floor':st[0],'turn':t,'creds':st[1],'hp':f"{st[2]}/{st[3]}"});last=st[0]
             if st[4]:cause=st[4];break
         if t%200==0:await close_modals(pg)
     d=await pg.evaluate("()=>({floor:G.depth,lvl:G.hero.lvl,creds:G.hero.creds,over:!!G.over,log:G.log.slice(-4).map(l=>l.m)})")
-    errs=pg.errs;await b.close();return {'cls':cls,'end':d,'cause':cause,'floors':per,'errors':errs}
+    errs=pg.errs;await b.close();return {'cls':cls,'end':d,'cause':cause,'floors':per,'acts':acts,'errors':errs}
 async def main(runs=1,turns=1500):
     async with async_playwright() as p:
         b,pg=await launch(p);await new_game(pg,god=True)
@@ -48,12 +51,21 @@ async def main(runs=1,turns=1500):
         res={'upgrade_audit':{'weapons_no_change':[w['k'] for w in audit['weapons'] if not w.get('changes',True)],
              'implants_no_change':[{'k':i['k'],'name':i.get('name'),'impLevel':i.get('impLevel')} for i in audit['implants'] if not i.get('statsThatMoved')],
              'detail':audit},'classes':classes,'runs':[]}
-        jobs=[run_class(p,c['cls'],turns) for c in classes for _ in range(runs)]
-        res['runs']=await asyncio.gather(*jobs)
+        sem=asyncio.Semaphore(int(os.environ.get('PAR','5')))
+        async def one(c):
+            async with sem:return await run_class(p,c,turns)
+        res['runs']=await asyncio.gather(*[one(c['cls']) for c in classes for _ in range(runs)])
+        summ={}
+        for r in res['runs']:
+            s_=summ.setdefault(r['cls'],{'runs':0,'floors':[],'killers':{},'creds':[]});s_['runs']+=1;s_['floors'].append(r['end']['floor']);s_['creds'].append(r['end']['creds'])
+            k=(r['end']['log'][-1] if r['end']['over'] and r['end']['log'] else 'alive');k=k.replace('You were killed by ','').rstrip('.');s_['killers'][k]=s_['killers'].get(k,0)+1
+        for c,v in summ.items():v['avg_floor']=round(sum(v['floors'])/len(v['floors']),1);v['best']=max(v['floors'])
+        res['summary']=summ
         print(report('balance',res));return res
 if __name__=='__main__':
     r=asyncio.run(main(int(sys.argv[1]) if len(sys.argv)>1 else 1,int(sys.argv[2]) if len(sys.argv)>2 else 1500))
     print('WEAPONS NO CHANGE:',r['upgrade_audit']['weapons_no_change'])
     print('IMPLANTS NO CHANGE:',r['upgrade_audit']['implants_no_change'])
     for c in r['classes']:print('CLASS',c)
-    for x in r['runs']:print('RUN',x['cls'],x['end']['floor'],x['end']['lvl'],x['end']['creds'],x['cause'],x['errors'][:2])
+    for c,v in r['summary'].items():print('SUMMARY',c,'avg floor',v['avg_floor'],'best',v['best'],'floors',v['floors'],'killers',sorted(v['killers'].items(),key=lambda x:-x[1])[:4])
+    print('ERRORS',[e for x in r['runs'] for e in x['errors']][:5])
